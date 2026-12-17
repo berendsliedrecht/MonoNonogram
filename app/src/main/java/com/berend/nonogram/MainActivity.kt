@@ -16,6 +16,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.berend.nonogram.ui.BoardScreen
 import com.berend.nonogram.ui.HomeScreen
 import com.berend.nonogram.ui.StatsScreen
+import com.berend.nonogram.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 
 class MainActivity : ComponentActivity() {
@@ -23,7 +24,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            ThemeMMD {
+            ThemeMMD(typography = systemTypography) {
                 NonogramApp()
             }
         }
